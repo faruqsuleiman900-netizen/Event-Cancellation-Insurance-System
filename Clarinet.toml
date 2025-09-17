@@ -1,0 +1,33 @@
+[project]
+name = 'Event-Cancellation-Insurance-System'
+description = ''
+authors = []
+telemetry = true
+cache_dir = '.\.cache'
+requirements = []
+[contracts.attendance-impact-calculator]
+path = 'contracts/attendance-impact-calculator.clar'
+clarity_version = 3
+epoch = 'latest'
+
+[contracts.multi-source-oracle]
+path = 'contracts/multi-source-oracle.clar'
+clarity_version = 3
+epoch = '3.2'
+
+[contracts.vendor-payout-automation]
+path = 'contracts/vendor-payout-automation.clar'
+clarity_version = 3
+epoch = '3.2'
+[repl.analysis]
+passes = ['check_checker']
+
+[repl.analysis.check_checker]
+strict = false
+trusted_sender = false
+trusted_caller = false
+callee_filter = false
+
+[repl.remote_data]
+enabled = false
+api_url = 'https://api.hiro.so'
